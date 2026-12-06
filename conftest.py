@@ -9,4 +9,3 @@ from src.main.api.fixtures.credit_user_fixture import *
 from src.main.api.fixtures.create_credit_fixture import *
 from src.main.api.fixtures.repay_credit_fixture import *
 from src.main.api.fixtures.db_fixture import *
-

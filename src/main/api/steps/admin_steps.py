@@ -7,6 +7,7 @@ from src.main.api.steps.base_steps import BaseSteps
 from src.main.api.foundation.endpoint import Endpoint
 from src.main.api.foundation.requesters.crud_requester import CrudRequester
 
+
 class AdminSteps(BaseSteps):
     def create_user(self, create_user_request: CreateUserRequest):
         response = ValidateCrudRequester(

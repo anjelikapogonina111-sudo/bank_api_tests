@@ -1,5 +1,4 @@
 # таблица банковского счета пользователя в БД
-
 from sqlalchemy import Column, Integer, String, Float, ForeignKey
 from src.main.api.db.base import Base
 

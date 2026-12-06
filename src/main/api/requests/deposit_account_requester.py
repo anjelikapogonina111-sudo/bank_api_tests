@@ -7,7 +7,6 @@ from src.main.api.requests.requester import Requester
 
 
 
-
 class DepositAccountRequester(Requester):
     def post(self, deposit_account_request: DepositAccountRequest) -> DepositAccountResponse | Response:
         url=f"{self.base_url}/account/deposit"

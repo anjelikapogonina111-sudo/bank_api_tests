@@ -1,19 +1,25 @@
+# генерация значений по правилам, заданным в creation_rule
 import random
 import uuid
 import rstr
 from typing import Any, get_type_hints, Annotated, get_origin, get_args
 from src.main.api.generators.creation_rule import CreationRule
 
-# генерация значений по правилам, заданным в creation_rule
+
 class RandomModelGenerator:
     @staticmethod
-    def generate(cls: type) -> Any:
+    def generate(cls: type, **kwargs) -> Any:
         type_hints = get_type_hints(cls, include_extras=True)
         init_data = {}
 
         for field_name, annotated_type in type_hints.items():
+
+            if field_name in kwargs:
+                init_data[field_name] = kwargs[field_name]
+                continue
+
             rule = None
-            actual_type = annotated_type()
+            actual_type = annotated_type
 
             if get_origin(annotated_type) is Annotated:
                 actual_type, *annotations = get_args(annotated_type)

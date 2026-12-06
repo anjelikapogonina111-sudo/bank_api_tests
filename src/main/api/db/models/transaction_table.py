@@ -2,7 +2,6 @@ from src.main.api.db.base import Base
 from sqlalchemy import Column, Integer, Float, String, DateTime, ForeignKey
 
 
-
 class Transaction(Base):
     __tablename__ = "transaction"
     id = Column(Integer, primary_key=True, autoincrement=True)

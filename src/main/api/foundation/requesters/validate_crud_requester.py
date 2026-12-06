@@ -1,16 +1,16 @@
 # позитивный тест
 from typing import Optional
-
 from src.main.api.configs.config import Config
+from src.main.api.foundation.endpoint import Endpoint
 from src.main.api.foundation.http_requester import HTTPRequester
 from src.main.api.foundation.requesters.crud_requester import CrudRequester
 from src.main.api.models.base_model import BaseModel
+from typing import Dict, Callable
 import allure
 
 
-
 class ValidateCrudRequester(HTTPRequester):
-    def __init__(self, request_specs, endpoint, response_specs):
+    def __init__(self, request_specs: Dict[str, str], endpoint: Endpoint, response_specs: Callable):
         super().__init__(request_specs, endpoint, response_specs)
         self.crud_requester = CrudRequester(
             request_specs= request_specs,

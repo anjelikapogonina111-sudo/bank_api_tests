@@ -31,6 +31,7 @@ class CrudRequester(HTTPRequester):
         self.response_specs(response)
         return response
 
+
     def delete(self, user_id: int) -> Response:
         response = requests.delete(
             url= f"{Config.fetch("backendUrl")}{self.endpoint.value.url}",

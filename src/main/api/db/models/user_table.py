@@ -1,5 +1,4 @@
 # таблица пользователя в БД
-
 from sqlalchemy import Column, Integer, String, DateTime
 from src.main.api.db.base import Base
 

@@ -1,6 +1,5 @@
 # создаем методы для проверки статусов кодов
 # статус коды, которые повторяются 200(статус ОК), 201(статус CREATED), 400
-
 from requests import Response
 from http import HTTPStatus
 
